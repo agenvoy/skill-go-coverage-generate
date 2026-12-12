@@ -4,7 +4,7 @@
 # skill-coverage-generate [![license](https://img.shields.io/github/license/pardnchiu/skill-coverage-generate)](LICENSE)
 
 > 一個 Claude Code Skill，自動分析 Go 測試覆蓋率（精確到每個函式），並生成 Table-Driven 測試案例，將專案覆蓋率提升至 ≥90% 門檻。
-> 在任意 Go 專案目錄下呼叫 `/coverage-generate`，即可完成原始碼探索、覆蓋率量測、測試生成的完整端到端流程。
+> 在任意 Go 專案目錄下呼叫 `/go-coverage-generate`，即可完成原始碼探索、覆蓋率量測、測試生成的完整端到端流程。
 
 ## 目錄
 
@@ -25,7 +25,7 @@
 ## 安裝
 
 ```bash
-git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/coverage-generate
+git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/go-coverage-generate
 ```
 
 ## 使用方法
@@ -33,7 +33,7 @@ git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/
 在 Go 專案目錄下呼叫技能：
 
 ```
-/coverage-generate
+/go-coverage-generate
 ```
 
 Claude 將執行完整的四階段工作流程——探索、分析、生成、驗證——並回報改善前後的覆蓋率差異。

@@ -4,7 +4,7 @@
 # skill-coverage-generate [![license](https://img.shields.io/github/license/pardnchiu/skill-coverage-generate)](LICENSE)
 
 > A Claude Code Skill that automatically analyzes Go test coverage per function and generates table-driven test cases to bring projects to ≥90% coverage threshold.
-> Invoke `/coverage-generate` from any Go project directory — it discovers source files, measures coverage, and writes missing test cases end-to-end.
+> Invoke `/go-coverage-generate` from any Go project directory — it discovers source files, measures coverage, and writes missing test cases end-to-end.
 
 ## Table of Contents
 
@@ -25,7 +25,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/coverage-generate
+git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/go-coverage-generate
 ```
 
 ## Usage
@@ -33,7 +33,7 @@ git clone https://github.com/pardnchiu/skill-coverage-generate ~/.claude/skills/
 From within a Go project directory, invoke the skill:
 
 ```
-/coverage-generate
+/go-coverage-generate
 ```
 
 Claude will run the full 4-phase workflow — discovery, analysis, generation, and validation — and report the before/after coverage delta.

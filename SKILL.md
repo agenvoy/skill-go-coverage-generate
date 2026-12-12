@@ -1,3 +1,8 @@
+---
+name: go-coverage-generate
+description: 分析 Go 專案的測試覆蓋率，並自動生成或更新測試檔案以達到 ≥90% 覆蓋率門檻。
+---
+
 # Go 測試覆蓋率生成器技能
 
 ## 目的
@@ -6,7 +11,7 @@
 ## 呼叫語法
 
 ```
-/coverage-generate [target]
+/go-coverage-generate [target]
 ```
 
 | 參數       | 說明                                      | 範例                     |
@@ -16,9 +21,9 @@
 
 **呼叫範例**：
 ```
-/coverage-generate                          # 全模組
-/coverage-generate ./internal/service/...   # 指定 package 群
-/coverage-generate ./pkg/utils              # 單一 package
+/go-coverage-generate                          # 全模組
+/go-coverage-generate ./internal/service/...   # 指定 package 群
+/go-coverage-generate ./pkg/utils              # 單一 package
 ```
 
 ## 工作流程概覽
@@ -293,7 +298,7 @@ echo "Current:  $(grep total coverage_new.out)"
 - [ ] 沒有引入匯入循環
 - [ ] 測試命名遵循慣例
 - [ ] 目標檔案的覆蓋率已改善
-- [ ] `CHANGELOG.md`「破壞性變更」已逐項比對既有測試檔，命中項已修改並列於回應
+- [ ] `CHANGELOG.md`「破壞性變更」已逐項比對既有測試檔，命中項已修改並列於回應；本次改了 `SKILL.md` 者已更新 CHANGELOG
 
 ---
 
@@ -364,7 +369,7 @@ done
 1. 更新 `CHANGELOG.md` 的「最新改動」日期
 2. 本次含移除行為或需既有產物端處理的變更 → 寫進「破壞性變更」（一項一行、新者在上，寫明既有產物中要找什麼 → 改成什麼）；新增與修正不記錄。CHANGELOG 不寫版號
 
-**為何：** 讀完整規範（本檔）即得最新規範；CHANGELOG 只負責快速定位既有測試檔與最新規範的差異，命中即直接修改。只記破壞性變更，檔案不隨改動無限增長；新增與修正的結果已在現行規範內，重跑即自動取得。
+**為何：** 讀完整規範（本檔）即得最新規範；CHANGELOG 只負責快速定位既有測試檔與最新規範的差異，命中即直接修改。只記破壞性變更，檔案不隨改動無限增長，落後多次的專案也能一次看完必須處理的項目；新增與修正的結果已在現行規範內，重跑即自動取得。
 
 ---
 
