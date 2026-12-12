@@ -10,7 +10,6 @@ Last updated: 2026-12-13
 </p>
 
 <p align="center">
-  <a href="https://github.com/agenvoy/skill-go-coverage-generate/releases"><img src="https://img.shields.io/github/v/tag/agenvoy/skill-go-coverage-generate?include_prereleases&style=for-the-badge" alt="Version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/agenvoy/skill-go-coverage-generate?include_prereleases&style=for-the-badge" alt="License"></a>
 </p>
 
